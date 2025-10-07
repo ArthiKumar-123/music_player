@@ -1,0 +1,39 @@
+[
+    {
+        "songName":"anju_vanna_poove",
+         "movieName":"thug life",
+         "singers":"Charulatha Mani",
+         "composer":"A.R. Rahman",
+         "type":"Sad",
+         "lang":"Tamil",
+         "songUrl":"https://cdn.masstamilan.sbs/upload_file/19/50/Anju_Vanna_Poove.mp3",
+         "imageUrl":"https://images.news9live.com/wp-content/uploads/2025/04/Thug-Life.jpg?w=802&enlarge=true",
+         "fullscreenImageUrl":"https://m.media-amazon.com/images/M/MV5BNWZlODdmODItODI0YS00OTc2LTg4MmUtZTJhMDc5YjM4ZDA5XkEyXkFqcGc@._V1_.jpg"
+    },
+    
+    {
+        "songName":"Engeyo",
+         "movieName":"thug life",
+         "singers":"Rakshita Suresh",
+         "composer":"A.R. Rahman",
+         "type":"Happy",
+         "lang":"Tamil",
+         "songUrl":"https://cdn.masstamilan.sbs/upload_file/19/50/Engeyo_-_Thug_Life.mp3",
+         "imageUrl":"https://images.news9live.com/wp-content/uploads/2025/04/Thug-Life.jpg?w=802&enlarge=tru",
+         "fullscreenImageUrl":"https://m.media-amazon.com/images/M/MV5BNWZlODdmODItODI0YS00OTc2LTg4MmUtZTJhMDc5YjM4ZDA5XkEyXkFqcGc@._V1_.jpg"
+    },
+    {
+        "songName":"Jingucha",
+         "movieName":"thug life",
+         "singers":"Vaishali Samant, Shakthisree Gopalan, Adithya RK",
+         "composer":"A.R. Rahman",
+         "type":"Happy",
+         "lang":"Tamil",
+         "songUrl":"https://cdn.masstamilan.sbs/upload_file/19/50/Jinguchaa_-_Thug_Life.mp3",
+         "imageUrl":"https://images.news9live.com/wp-content/uploads/2025/04/Thug-Life.jpg?w=802&enlarge=tru",
+         "fullscreenImageUrl":"https://m.media-amazon.com/images/M/MV5BNWZlODdmODItODI0YS00OTc2LTg4MmUtZTJhMDc5YjM4ZDA5XkEyXkFqcGc@._V1_.jpg"
+         
+    }
+    
+
+]
